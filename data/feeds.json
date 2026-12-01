@@ -1,16 +1,20 @@
 {
-  "generatedAt": "2026-11-24T04:08:56.431Z",
-  "github": null,
+  "generatedAt": "2026-12-01T08:48:10.850Z",
+  "github": {
+    "text": "deleted in",
+    "link": "https://github.com/jsr6720/duly-noted-jsrowe",
+    "date": "2026-11-28T07:18:42Z"
+  },
   "feeds": {
     "jsrowe": {
       "title": "Why AI Won’t Break Brooks’s Law",
       "link": "https://www.jsrowe.com/brooks-law/",
-      "date": "2026-04-25T20:09:51+00:00"
+      "date": "2026-04-25T16:09:51-04:00"
     },
     "noted": {
-      "title": "ai and hucksters",
-      "link": "https://noted.jsrowe.com/ai-and-hucksters/",
-      "date": "Sun, 15 Feb 2026 21:39:09 +0000"
+      "title": "agreed and 6 months ago",
+      "link": "https://noted.jsrowe.com/agreed-and-6-months-ago/",
+      "date": "Sat, 28 Nov 2026 06:56:01 +0000"
     }
   }
 }
